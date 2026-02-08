@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Game } from "@/lib/types";
-import { splitPipe } from "@/lib/data";
+import { splitPipe } from "@/lib/utils";
 
 export function GameCard({ g }: { g: Game }){
   const who = splitPipe(g.who_for).slice(0, 3);

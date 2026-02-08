@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Product } from "@/lib/types";
-import { splitPipe } from "@/lib/data";
+import { splitPipe } from "@/lib/utils";
 
 type MonitorFilters = {
   q: string;

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Product } from "@/lib/types";
-import { splitPipe } from "@/lib/data";
+import { splitPipe } from "@/lib/utils";
 
 export function ProductCard({ p }: { p: Product }){
   const tags = splitPipe(p.tags).slice(0, 3);
